@@ -10,13 +10,18 @@ namespace TemperatureSorting
         static void Main(string[] args)
         {
            // SelectionSort sorter = new SelectionSort();
-
-
+            //SelectionSort selectionSort = new SelectionSort();
+            ISortingAlgorithm selectionSort = new TemperatureSorting.Sorting.SelectionSort();
+            selectionSort.temperatureData = DataFormat.Load(50000);
+            selectionSort.Sort();
+            selectionSort.Results();
+            Console.WriteLine(selectionSort.GetArrayAccesses());
+            Console.WriteLine(selectionSort.GetComparisons());
         }
         
     } 
     internal class DataFormat {
-        public TemperatureData[] DataFormat(int size)
+        public static TemperatureData[] Load(int size)
         {
             TemperatureData[] data = new TemperatureData[size];
             foreach (string line in File.ReadLines("ghcn_tmax_2023.csv").Skip(1))
@@ -27,9 +32,10 @@ namespace TemperatureSorting
                 if (size == 0)
                  return data;
             }
+            throw new InvalidOperationException("it wouldnt compile if i didnt place this here lol");
         }
     }
-    internal class TemperatureData
+    public class TemperatureData
     {
         public string station {get; set;}
         public DateTime date {get; set;}
@@ -42,10 +48,10 @@ namespace TemperatureSorting
         temperature = tempTemperature;    
         }
     } 
-    internal interface ISortingAlgorithm
+    public interface ISortingAlgorithm
     {
-        TemperatureData[] TemperatureData { get; set; }
-        public TemperatureData[] Sort();
+        public TemperatureData[] temperatureData { get; set; }
+        public void Sort();
         public bool IsSorted()
         {
             double previous = double.MinValue;
@@ -59,21 +65,10 @@ namespace TemperatureSorting
             }
             return true;
         }
-        public bool StartTimer()
-        {
-            timer = new System.Timers.Timer(3600000); //1 hour
-            Timer.elapsed += OnTimedEvent;
-        }
-        
-        private void OnTimedEvent(Object source, ElapsedEventArgs e)
-        {
-            return false;
-             //the code that stops the sorting thing, hopefully itll work later
-        }
-        public double GetComparisons();
-        public double GetArrayAccesses();
-        public double GetComparisonsToComplete();
-        public double GetArrayAccessesToComplete();
+        public long GetComparisons();
+        public long GetArrayAccesses();
+        public double GetComparisonsPercentage();
+        public double GetArrayAccessesPercentage();
         public void Results()
         { 
             double sum = 0;

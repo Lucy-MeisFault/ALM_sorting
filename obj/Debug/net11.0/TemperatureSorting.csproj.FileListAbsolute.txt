@@ -1,0 +1,17 @@
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.AssemblyInfoInputs.cache
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.AssemblyInfo.cs
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.csproj.CoreCompileInputs.cache
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\ghcn_tmax_2023.csv
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.exe
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.deps.json
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.runtimeconfig.json
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.runtimeconfig.dev.json
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.dll
+C:\Users\spravce\Desktop\sorting alm\bin\Debug\net11.0\TemperatureSorting.pdb
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.dll
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\refint\TemperatureSorting.dll
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.pdb
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.genruntimeconfig.cache
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\ref\TemperatureSorting.dll
+C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\Temperat.66E7E72F.Up2Date

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "TemperatureSorting/1.0.0": {
+        "runtime": {
+          "TemperatureSorting.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TemperatureSorting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
