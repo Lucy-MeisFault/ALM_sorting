@@ -23,6 +23,11 @@ namespace TemperatureSorting
     internal class DataFormat {
         public static TemperatureData[] Load(int size)
         {
+            do
+            {
+                
+            }
+            while (true);
             TemperatureData[] data = new TemperatureData[size];
             foreach (string line in File.ReadLines("ghcn_tmax_2023.csv").Skip(1))
             {
@@ -69,6 +74,7 @@ namespace TemperatureSorting
         public long GetArrayAccesses();
         public double GetComparisonsPercentage();
         public double GetArrayAccessesPercentage();
+        public string ToString();
         public void Results()
         { 
             double sum = 0;
@@ -101,8 +107,9 @@ namespace TemperatureSorting
                 closestToMed = temperatureData[i].temperature;
                 }
             }
-
-
+            Console.WriteLine("=============" + this.ToString() + "=============");
+            if (IsSorted())
+            {
             Console.WriteLine("Lowest temperature:" + Math.Round(temperatureData[0].temperature, 2) + ", measured in " + temperatureData[0].station + ", at " + temperatureData[0].date);
             Console.WriteLine("Highest temperature:" + Math.Round(temperatureData[temperatureData.Length-1].temperature, 2) + ", measured in " + temperatureData[temperatureData.Length-1].station + ", at " + temperatureData[temperatureData.Length-1].date);
             Console.WriteLine("");
@@ -112,7 +119,14 @@ namespace TemperatureSorting
             Console.WriteLine("Median temperature: " + Math.Round(med, 2));
             Console.WriteLine("The closest was: " + Math.Round(medianestTemp.temperature, 2) + ", measured in " + medianestTemp.station + ", at " + medianestTemp.date);
             Console.WriteLine("");
-            Console.WriteLine("");
+            Console.WriteLine("Total comparisons: " + GetComparisons() + "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" );
+
+            Console.WriteLine("=============================================="); 
+            }
+            else
+            {
+                Console.WriteLine("finished at" + "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
+            }
         }
     }
 }
