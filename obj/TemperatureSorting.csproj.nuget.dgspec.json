@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\spravce\\Desktop\\sorting alm\\TemperatureSorting.csproj": {}
+    "C:\\Users\\User\\Documents\\GitHub\\ALM_sorting\\TemperatureSorting.csproj": {}
   },
   "projects": {
-    "C:\\Users\\spravce\\Desktop\\sorting alm\\TemperatureSorting.csproj": {
+    "C:\\Users\\User\\Documents\\GitHub\\ALM_sorting\\TemperatureSorting.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\spravce\\Desktop\\sorting alm\\TemperatureSorting.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Documents\\GitHub\\ALM_sorting\\TemperatureSorting.csproj",
         "projectName": "TemperatureSorting",
-        "projectPath": "C:\\Users\\spravce\\Desktop\\sorting alm\\TemperatureSorting.csproj",
-        "packagesPath": "C:\\Users\\spravce\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\spravce\\Desktop\\sorting alm\\obj\\",
+        "projectPath": "C:\\Users\\User\\Documents\\GitHub\\ALM_sorting\\TemperatureSorting.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\User\\Documents\\GitHub\\ALM_sorting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\spravce\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"

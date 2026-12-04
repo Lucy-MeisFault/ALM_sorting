@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TemperatureSorting")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32afcc2949647e1d37774f33e8083a6d2d0486f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("TemperatureSorting")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TemperatureSorting")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

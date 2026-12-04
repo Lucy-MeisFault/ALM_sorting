@@ -17,16 +17,15 @@ namespace TemperatureSorting.Sorting
 
             
             int size = temperatureData.Length;
-            using var cancelToken = new CancellationTokenSource(3600000);
-
+            using var cancelToken = new CancellationTokenSource(3600000); //3600000
+            Console.WriteLine(new DateTime());
             for (int i = 0; i < size - 1; i++)
             {
             if (cancelToken.IsCancellationRequested)
             {
                 return;
             }
-            comparisons++; //placed behind the check so that it doesnt count the extra one if interrupted
-
+            comparisons++; 
             int index = i;
             for (int j = i+1; j < size; j++)
                 {
@@ -46,6 +45,7 @@ namespace TemperatureSorting.Sorting
             comparisons++;
             }
             comparisons++;
+            Console.WriteLine(new DateTime());
         }
         public long GetComparisons()
         {
@@ -55,13 +55,15 @@ namespace TemperatureSorting.Sorting
         {
             return arrayAccesses;
         }
-        public double GetComparisonsPercentage()
+        public double GetPercentageCompleted()
         {
-            return 0;
+            double percentage = GetArrayAccesses() / ((temperatureData.Length * temperatureData.Length) / 100);
+            Math.Round(percentage, 2);
+            return percentage;
         }
-        public double GetArrayAccessesPercentage()
+        public override string ToString()
         {
-            return 0;
+            return "Selection Sort :D";
         }
 
     }

@@ -2,40 +2,35 @@ using System.ComponentModel.Design;
 using System.Data;
 using System.Runtime.CompilerServices;
 using TemperatureSorting.Sorting;
-
+using System.Globalization; // it stopped working when i switched pcs sob
 namespace TemperatureSorting
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-           // SelectionSort sorter = new SelectionSort();
-            //SelectionSort selectionSort = new SelectionSort();
             ISortingAlgorithm selectionSort = new TemperatureSorting.Sorting.SelectionSort();
-            selectionSort.temperatureData = DataFormat.Load(50000);
-            selectionSort.Sort();
+            selectionSort.temperatureData = DataFormat.Load(2000);
+            selectionSort.Sort(); 
             selectionSort.Results();
-            Console.WriteLine(selectionSort.GetArrayAccesses());
-            Console.WriteLine(selectionSort.GetComparisons());
         }
         
     } 
     internal class DataFormat {
         public static TemperatureData[] Load(int size)
         {
-            do
-            {
-                
-            }
-            while (true);
+
             TemperatureData[] data = new TemperatureData[size];
             foreach (string line in File.ReadLines("ghcn_tmax_2023.csv").Skip(1))
             {
                 string[] split = line.Split(';');
                 size--;
-                data[size] = new TemperatureData(split[0], Convert.ToDateTime(split[1]), Convert.ToDouble(split[2]));
+                data[size] = new TemperatureData(
+                split[0],
+                DateTime.ParseExact(split[1], "yyyy-MM-dd", CultureInfo.InvariantCulture),
+                double.Parse(split[2], CultureInfo.InvariantCulture));
                 if (size == 0)
-                 return data;
+                    return data;
             }
             throw new InvalidOperationException("it wouldnt compile if i didnt place this here lol");
         }
@@ -72,8 +67,7 @@ namespace TemperatureSorting
         }
         public long GetComparisons();
         public long GetArrayAccesses();
-        public double GetComparisonsPercentage();
-        public double GetArrayAccessesPercentage();
+        public double GetPercentageCompleted();
         public string ToString();
         public void Results()
         { 
@@ -119,13 +113,17 @@ namespace TemperatureSorting
             Console.WriteLine("Median temperature: " + Math.Round(med, 2));
             Console.WriteLine("The closest was: " + Math.Round(medianestTemp.temperature, 2) + ", measured in " + medianestTemp.station + ", at " + medianestTemp.date);
             Console.WriteLine("");
-            Console.WriteLine("Total comparisons: " + GetComparisons() + "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" );
-
-            Console.WriteLine("=============================================="); 
+            Console.WriteLine("Total comparisons: " + GetComparisons());
+            Console.WriteLine("");
+            Console.WriteLine("Total array accesses: " + GetArrayAccesses());
+            Console.WriteLine("==============================================");
             }
             else
             {
-                Console.WriteLine("finished at" + "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
+            Console.WriteLine("finished at " + GetPercentageCompleted() + "%");
+            Console.WriteLine("Total comparisons: " + GetComparisons());
+            Console.WriteLine("");
+            Console.WriteLine("Total array accesses: " + GetArrayAccesses());
             }
         }
     }

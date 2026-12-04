@@ -15,3 +15,21 @@ C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.pdb
 C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\TemperatureSorting.genruntimeconfig.cache
 C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\ref\TemperatureSorting.dll
 C:\Users\spravce\Desktop\sorting alm\obj\Debug\net11.0\Temperat.66E7E72F.Up2Date
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.exe
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.deps.json
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.runtimeconfig.json
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.runtimeconfig.dev.json
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.dll
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\TemperatureSorting.pdb
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.AssemblyInfoInputs.cache
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.AssemblyInfo.cs
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.sourcelink.json
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.dll
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\refint\TemperatureSorting.dll
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.pdb
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\TemperatureSorting.genruntimeconfig.cache
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\ref\TemperatureSorting.dll
+C:\Users\User\Documents\GitHub\ALM_sorting\obj\Debug\net11.0\Temperat.66E7E72F.Up2Date
+C:\Users\User\Documents\GitHub\ALM_sorting\bin\Debug\net11.0\ghcn_tmax_2023.csv
