@@ -63,7 +63,7 @@ namespace TemperatureSorting.Sorting
         }
         public override string ToString()
         {
-            return "Selection Sort :D";
+            return "Selection Sort";
         }
 
     }

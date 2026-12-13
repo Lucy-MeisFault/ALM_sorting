@@ -10,18 +10,27 @@ namespace TemperatureSorting.Sorting //um yea
     
     public void Sort()
         {
-
+            using var cancelToken = new CancellationTokenSource(3600000);
+            
             for (int i = 1; i < temperatureData.Length; i++)
             {
+            if (cancelToken.IsCancellationRequested)
+                return;
+            comparisons++; 
+
             for (int j = i; j < 0; j--)
                 {
-                    if (temperatureData[j].temperature < )
+                comparisons++; 
+                    if (temperatureData[j].temperature > temperatureData[j-1].temperature)
+                    {
+                    (temperatureData[j],  temperatureData[j-1]) = (temperatureData[j-1], temperatureData[j]);
+                    arrayAccesses+=4;
+                    }
+                    arrayAccesses+=2;
+                comparisons++; 
                 }
-
-
-
-
-
+                comparisons++;
+            comparisons++;
             }
         }
         public long GetComparisons()
@@ -40,7 +49,8 @@ namespace TemperatureSorting.Sorting //um yea
         }
         public override string ToString()
         {
-            return "Insertion Sort :D";
+            return "Insertion Sort";
         }
+
     }
 }
