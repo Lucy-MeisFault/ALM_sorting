@@ -101,7 +101,7 @@ namespace TemperatureSorting
                 closestToMed = temperatureData[i].temperature;
                 }
             }
-            Console.WriteLine("=============" + this.ToString() + "=============");
+            Console.WriteLine("============= " + this.ToString() + " =============");
             if (IsSorted())
             {
             Console.WriteLine("Lowest temperature:" + Math.Round(temperatureData[0].temperature, 2) + ", measured in " + temperatureData[0].station + ", at " + temperatureData[0].date);
