@@ -8,7 +8,17 @@ namespace TemperatureSorting.Sorting
     
     public void Sort()
     {
-
+        using var cancelToken = new CancellationTokenSource(3600000); //3600000
+        double pivot = temperatureData[temperatureData.Length-1].temperature;
+        int i = -1;
+        for (int j = 0; j < temperatureData.Length; j++)
+            {
+                if (temperatureData[j].temperature < pivot)
+                {
+                    i++;
+                    (temperatureData[j], temperatureData[i]) = (temperatureData[i], temperatureData[j]);
+                }
+            }
     }
     public long GetComparisons()
     {
