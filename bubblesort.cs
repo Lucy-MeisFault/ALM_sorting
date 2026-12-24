@@ -8,7 +8,20 @@ namespace TemperatureSorting.Sorting
     
     public void Sort()
     {
-
+        for (i = 0; i < temperatureData.Length; i++)
+        {
+            bool swapped = false;
+            for (j = 0; j < (temperatureData.Length - i - 1); j+++)
+            {
+                if (temperatureData[j] > temperatureData[j+1])
+                {
+                    (temperatureData[j], temperatureData[j+1]) = (temperatureData[j+1], temperatureData[j])
+                    swapped = true;
+                }
+            if (swapped == false)
+                break;
+            }
+        }
     }
     public long GetComparisons()
     {
@@ -28,6 +41,5 @@ namespace TemperatureSorting.Sorting
     {
         return "Bubble Sort";
     }
-
     }
 }
